@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npx create-next-app@latest app --typescript --tailwind --eslint --app --src-dir=false --import-alias=\"@/*\" --yes)",
+      "Bash(npm install *)",
+      "Bash(npm cache *)",
+      "Bash(tasklist)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /F /PID 36396)",
+      "Bash(taskkill /F /PID 41948)",
+      "Bash(taskkill /F /PID 24692)",
+      "Bash(taskkill /F /PID 45824)",
+      "Bash(taskkill /F /PID 44644)",
+      "Bash(taskkill /F /PID 40676)",
+      "Bash(npx next *)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(taskkill /F /PID 71676)",
+      "Bash(taskkill //F //PID 36396)",
+      "Bash(taskkill //F //PID 71676)",
+      "Bash(rm -rf \"C:\\\\Users\\\\Admin\\\\Documents\\\\claude code\\\\wuxianyijin20260424\\\\app\\\\.next\")",
+      "Bash(node -e ' *)",
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Bash(curl -s http://localhost:3000/upload -o /dev/null -w \"%{http_code}\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
